@@ -442,4 +442,4 @@ For a chapter-by-chapter explanation and code mapping, see [`docs/clean-code-ref
 
 ---
 
-**Project principle:** deterministic policies identify what violates the configured guardrails; AI helps explain how a developer may fix those findings; the developer remains responsible for reviewing and applying changes.
+**Project  principle:** deterministic policies identify what violates the configured guardrails; AI helps explain how a developer may fix those findings; the developer remains responsible for reviewing and applying changes.
